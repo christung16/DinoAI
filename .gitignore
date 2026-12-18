@@ -2,3 +2,8 @@
 logs
 train
 DinoAI_complete*
+tests/*
+*.old
+*.pptx
+__pycache__/
+*.py[cod]

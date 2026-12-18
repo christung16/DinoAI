@@ -1,0 +1,14 @@
+torch
+torchvision
+torchaudio
+stable-baselines3[extra]
+gymnasium
+numpy
+opencv-python
+matplotlib
+tensorboard
+# TensorBoard 2.20 imports pkg_resources, which newer setuptools removes.
+setuptools<81
+# The Dino adapter uses the Chromium version bundled with this release.
+playwright==1.66.0
+ipykernel
